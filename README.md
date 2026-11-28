@@ -84,3 +84,5 @@ To deploy:
 3. Sync the Blueprint.
 4. Set `GEMINI_API_KEY` on the backend service in the Render dashboard.
 5. Open the `crop-care-frontend` service URL after the deploy completes.
+Health Check :
+ https://crop-care-backend.onrender.com/api/actuator/health
